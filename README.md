@@ -94,10 +94,6 @@ MIT — see [LICENSE](LICENSE).
 - Email: [yashh.patell03@gmail.com](mailto:yashh.patell03@gmail.com)
 - GitHub: [github.com/yash-patel-it](https://github.com/yash-patel-it)
 
-## Live demo links (Vercel)
+## Live demo links (GitHub Pages)
 
-Static site, Vercel-ready (`vercel.json`: clean URLs, no build step).
-Project-card "Live demo" links are configured in ONE place:
-`DEMO_URLS` at the top of `assets/js/main.js`. Fill in each project's
-Vercel URL after deploying it; empty values hide the link and cards
-fall back to GitHub only.
+Project-card "Live demo" links are configured in ONE place: `DEMO_URLS` at the top of `assets/js/main.js`, pointing to each project's GitHub Pages demo.

@@ -1,11 +1,9 @@
-// Live demo URLs (Vercel) — set these in ONE place after deploying.
+// Live demo URLs (GitHub Pages) — set in ONE place.
 // Leave a value empty ("") to hide that project's "Live demo" link.
-// Planned project names: yash-netops-lab, yash-helpdesk-ticketing,
-// yash-network-monitor (actual *.vercel.app subdomains may differ).
 const DEMO_URLS = {
-  netopsLab: "",
-  helpdesk: "",
-  networkMonitor: "",
+  netopsLab: "https://yash-patel-it.github.io/netops-lab/",
+  helpdesk: "https://yash-patel-it.github.io/helpdesk-ticketing/",
+  networkMonitor: "https://yash-patel-it.github.io/network-monitor/",
 };
 
 document.querySelectorAll("[data-demo]").forEach((githubLink) => {
