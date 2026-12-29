@@ -327,6 +327,7 @@ strong { color: #fff; }
 .project-card p:not(.project-kicker) { color: var(--muted); flex: 1; }
 .project-card .tag-list { margin-bottom: 1.2rem; }
 .project-link { font-weight: 700; text-decoration: none; }
+.project-demo-link { margin-left: 1rem; }
 .project-link:hover { text-decoration: underline; }
 .projects-note { color: var(--muted); margin-top: 1.6rem; }
 

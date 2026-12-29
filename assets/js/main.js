@@ -1,3 +1,25 @@
+// Live demo URLs (Vercel) — set these in ONE place after deploying.
+// Leave a value empty ("") to hide that project's "Live demo" link.
+// Planned project names: yash-netops-lab, yash-helpdesk-ticketing,
+// yash-network-monitor (actual *.vercel.app subdomains may differ).
+const DEMO_URLS = {
+  netopsLab: "",
+  helpdesk: "",
+  networkMonitor: "",
+};
+
+document.querySelectorAll("[data-demo]").forEach((githubLink) => {
+  const url = DEMO_URLS[githubLink.dataset.demo];
+  if (!url) return;
+  const demo = document.createElement("a");
+  demo.className = "project-link project-demo-link";
+  demo.href = url;
+  demo.target = "_blank";
+  demo.rel = "noopener noreferrer";
+  demo.textContent = "Live demo \u2197";
+  githubLink.after(demo);
+});
+
 // Yash Patel — Portfolio interactions
 // Mobile menu, scroll-reveal, active nav link, footer year.
 // No dependencies; respects prefers-reduced-motion.

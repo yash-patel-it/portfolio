@@ -20,3 +20,6 @@ __pycache__/
 
 # Node (if tooling is added later)
 node_modules/
+
+# Vercel
+.vercel
